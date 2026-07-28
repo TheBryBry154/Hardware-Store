@@ -16,5 +16,6 @@ public class HardwareStore {
         IEventBus modEventBus = context.getModEventBus();
 
         LOGGER.info("The hardware store is open!");
+        // mmmmmm hardware
     }
 }
