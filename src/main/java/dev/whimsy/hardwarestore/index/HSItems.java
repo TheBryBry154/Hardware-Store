@@ -9,8 +9,11 @@ public class HSItems {
 
     static Registrate REGISTRATE = HardwareStore.registrate();
 
-    public static final ItemEntry<FiveGallonBucketItem> FIVE_B_BUCKET =
+    public static final ItemEntry<FiveGallonBucketItem> FIVE_GALLON_BUCKET =
             REGISTRATE.item("five_gallon_bucket", FiveGallonBucketItem::new)
+                    .properties(p -> p
+                            .stacksTo(1)
+                    )
                     .register();
 
     public static void register() {}

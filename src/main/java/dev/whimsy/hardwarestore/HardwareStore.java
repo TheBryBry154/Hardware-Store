@@ -22,12 +22,13 @@ public class HardwareStore {
     private static final Registrate REGISTRATE = Registrate.create(MODID);
 
     private static final RegistryEntry<CreativeModeTab> defaultCreativeModeTab = REGISTRATE.object("hardware")
-            .defaultCreativeTab(tab -> tab
-                    .withBackgroundLocation(asResource("textures/gui/homedepot_inventory.png"))
-                    .withLabelColor(0xFFFFF0)
-                    .withTabsImage(asResource("textures/gui/homedepot_tabs.png"))
+            .defaultCreativeTab(
+//                    tab -> tab
+//                    .withBackgroundLocation(asResource("textures/gui/homedepot_inventory.png"))
+//                    .withLabelColor(0xFFFFF0)
+//                    .withTabsImage(asResource("textures/gui/homedepot_tabs.png"))
             )
-            .register();
+            .register(); // uncomment above for the silly inventory
 
     public HardwareStore(FMLJavaModLoadingContext context) {
         IEventBus modEventBus = context.getModEventBus();
@@ -45,9 +46,5 @@ public class HardwareStore {
 
     public static Registrate registrate() {
         return REGISTRATE;
-    }
-
-    public static RegistryEntry<CreativeModeTab> getDefaultCreativeModeTab() {
-        return defaultCreativeModeTab;
     }
 }
