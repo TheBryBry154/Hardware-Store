@@ -13,13 +13,13 @@ import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
-@Mod(HardwareStore.MODID)
+@Mod(HardwareStore.MOD_ID)
 public class HardwareStore {
-    public static final String MODID = "hardwarestore";
+    public static final String MOD_ID = "hardwarestore";
     public static final String NAME = "Hardware Store";
     private static final Logger LOGGER = LogManager.getLogger("Aisle 15");
 
-    private static final Registrate REGISTRATE = Registrate.create(MODID);
+    private static final Registrate REGISTRATE = Registrate.create(MOD_ID);
 
     private static final RegistryEntry<CreativeModeTab> defaultCreativeModeTab = REGISTRATE.object("hardware")
             .defaultCreativeTab(
@@ -41,7 +41,7 @@ public class HardwareStore {
     }
 
     public static ResourceLocation asResource(String path) {
-        return ResourceLocation.fromNamespaceAndPath(MODID, path);
+        return ResourceLocation.fromNamespaceAndPath(MOD_ID, path);
     }
 
     public static Registrate registrate() {
