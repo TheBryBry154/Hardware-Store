@@ -17,13 +17,13 @@ public class HSItems {
                     )
                     .register();
 
-    public static final ItemEntry<NailItem> NAIL =
-            REGISTRATE.item("nail", NailItem::new)
-                    .properties(p -> p
-                            .stacksTo(64)
-                    )
-                    .defaultModel()
-                    .register();
+//    public static final ItemEntry<NailItem> NAIL =
+//            REGISTRATE.item("nail", NailItem::new)
+//                    .properties(p -> p
+//                            .stacksTo(64)
+//                    )
+//                    .defaultModel()
+//                    .register();
 
     public static void register() {}
 }

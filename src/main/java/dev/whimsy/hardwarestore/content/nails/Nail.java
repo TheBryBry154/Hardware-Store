@@ -10,19 +10,21 @@ public class Nail {
     public Double rotation = 0.0;
     public Direction direction;
     public BlockPos initialPos;
-    private static Integer nextNail = 0;
+    public Integer id;
+    public static Integer nextNail = 0;
 
     public static Map<Integer, Nail> nails = new HashMap<>();
 
 
-    private Nail(Double rotation, Direction direction, BlockPos initialPos){
+    private Nail(Double rotation, Direction direction, BlockPos initialPos, Integer id){
         this.rotation = rotation;
         this.direction = direction;
         this.initialPos = initialPos;
+        this.id = id;
     }
 
     public static Nail newNail(Double rotation, Direction direction, BlockPos initialPos){
-        Nail nail = new Nail(rotation, direction, initialPos);
+        Nail nail = new Nail(rotation, direction, initialPos, nextNail++);
         nails.put(nextNail++, nail);
 
         return nail;
@@ -35,5 +37,12 @@ public static Nail grabThatNailOerThereSonny(BlockPos pos){
         }
         return null;
 }
-
+    public static Nail grabById(int id) {
+        for (Nail nail : nails.values()) {
+            if (nail.id.equals(id)) {
+                return nail;
+            }
+        }
+        return null;
+    }
 }
